@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Any File Converter</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; }
+    .drop { border: 2px dashed #bbb; padding: 30px; text-align: center; border-radius: 8px; }
+    input[type="file"] { display: none; }
+    .controls { margin-top: 12px; display:flex; gap:8px; align-items:center; }
+    .btn { padding: 8px 12px; border-radius:6px; border:1px solid #af6464; background:#d5c6c6; cursor:pointer; }
+    .output { margin-top:20px; }
+  </style>
+</head>
+<body>
+  <h1>File Converter</h1>
+  <div class="drop" id="drop">
+    <p id="drop-text">Drag & drop a file here or <label class="btn" for="file">choose file</label></p>
+    <input id="file" type="file" />
+    <div class="controls">
+      <label for="ext">Convert to extension (example: <code>pdf</code>, <code>docx</code>, <code>txt</code>):</label>
+      <input id="ext" type="text" placeholder="pdf" value="pdf" />
+      <button id="send" class="btn">Convert</button>
+    </div>
+    <div class="output" id="output"></div>
+  </div>
+
+  <script>
+    const fileInput = document.getElementById('file');
+    const drop = document.getElementById('drop');
+    const extInput = document.getElementById('ext');
+    const sendBtn = document.getElementById('send');
+    const output = document.getElementById('output');
+    let file = null;
+
+    // drag & drop
+    ['dragenter','dragover'].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.style.borderColor = '#333'; }));
+    ['dragleave','drop'].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.style.borderColor = '#bbb'; }));
+    drop.addEventListener('drop', ev => {
+      const f = ev.dataTransfer.files[0];
+      if (f) { file = f; document.getElementById('drop-text').innerText = f.name; }
+    });
+
+    fileInput.addEventListener('change', e => {
+      file = e.target.files[0];
+      if (file) document.getElementById('drop-text').innerText = file.name;
+    });
+
+    sendBtn.addEventListener('click', async () => {
+      output.innerHTML = '';
+      if (!file) { output.innerText = 'Please select a file first.'; return; }
+      const targetExt = extInput.value.trim().replace(/^\./,'').toLowerCase();
+      if (!targetExt) { output.innerText = 'Please enter a target extension (e.g. pdf)'; return; }
+
+      const form = new FormData();
+      form.append('file', file);
+      form.append('ext', targetExt);
+
+      output.innerText = 'Uploading & converting...';
+      try {
+        const res = await fetch('/convert', { method: 'POST', body: form });
+        if (!res.ok) {
+          const text = await res.text();
+          output.innerText = 'Server error: ' + text;
+          return;
+        }
+
+        const blob = await res.blob();
+        const disposition = res.headers.get('content-disposition') || '';
+        const filenameMatch = disposition.match(/filename="?([^"]+)"?/);
+        const filename = filenameMatch ? filenameMatch[1] : `converted.${targetExt}`;
+
+        // create download link
+        const url = URL.createObjectURL(blob);
+        output.innerHTML = `<p>Conversion complete: <a href="${url}" download="${filename}">Download ${filename}</a></p>`;
+      } catch (err) {
+        output.innerText = 'Error: ' + err.message;
+      }
+    });
+  </script>
+</body>
+</html>

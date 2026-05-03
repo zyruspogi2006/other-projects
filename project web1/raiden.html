@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raiden Shogun - Genshin Impact</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    nav.top-nav {
+      background: #020617;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 2px solid #0ea5e9;
+    }
+
+    nav.top-nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #0ea5e9;
+      cursor: pointer;
+    }
+
+    nav.top-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav.top-nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    nav.top-nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    .character-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111827;
+      border-bottom: 1px solid rgba(14, 165, 233, 0.2);
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .character-nav a {
+      padding: 8px 16px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+    }
+
+    .character-nav a:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    .character-nav .character-name {
+      color: #0ea5e9;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      nav.top-nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav.top-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .character-nav {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+    }
+
+    header {
+      background: linear-gradient(135deg, #5b21b6, #a855f7);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .character-img {
+      max-width: 300px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(168, 85, 247, 0.3);
+    }
+
+    section {
+      background: #111827;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border-left: 4px solid #a855f7;
+    }
+
+    section h2 {
+      color: #a855f7;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    section p {
+      line-height: 1.8;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .weapons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .weapon {
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid rgba(168, 85, 247, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .weapon:hover {
+      border-color: #a855f7;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(168, 85, 247, 0.2);
+    }
+
+    .weapon h3 {
+      color: #a855f7;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .weapons-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo" onclick="window.location='index.htm'">⚔️ Genshin Impact</div>
+    <ul>
+      <li><a href="index.htm">Home</a></li>
+      <li><a href="genshhin.html">Characters</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="character-nav">
+    <span class="character-name">⚡ Raiden Shogun - Electro Archon</span>
+    <div>
+      <a href="diluc.html">← Previous</a>
+      <a href="genshhin.html">All Characters</a>
+      <a href="venti.html">Next →</a>
+    </div>
+  </div>
+
+  <a href="genshhin.html" class="back-btn">← Back to Characters</a>
+
+  <header>
+    <h1>Raiden Shogun - The Electro Archon</h1>
+    <p>Electro Element | 5-Star Archon</p>
+  </header>
+
+  <div class="container">
+    <img src="raiden.png" alt="Raiden Shogun" class="character-img">
+
+    <section>
+      <h2>Story</h2>
+      <p>
+        The Raiden Shogun is the electro Archon and the supreme ruler of Inazuma. Known as the "Raiden Ei," she has ruled the Inazuma Shogunate for thousands of years with unwavering resolve. Her dream of "Eternity" drives all her actions, though the pursuit of this ideal has created conflict across her domain.
+      </p>
+      <p>
+        Despite her stoic and formal demeanor, the Raiden Shogun possesses great strength and wisdom accumulated over millennia. She is a master of the blade and commands electro powers with devastating precision. Her journey involves balancing her vision of eternity with the changing desires of her people and allies.
+      </p>
+    </section>
+
+    <section>
+      <h2>Weapons</h2>
+      <p>Raiden Shogun's preferred weapons for combat:</p>
+      <div class="weapons-grid">
+        <div class="weapon">
+          <h3>Engulfing Lightning</h3>
+          <p>The signature weapon of Raiden Shogun, greatly increasing her energy recharge and burst damage.</p>
+        </div>
+        <div class="weapon">
+          <h3>The Catch</h3>
+          <p>A polearm that increases burst damage and energy recovery, perfect for elemental burst builds.</p>
+        </div>
+        <div class="weapon">
+          <h3>Lithic Spear</h3>
+          <p>A polearm that grows stronger the more Liyue characters are in the party, offering increased ATK.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Favorite Hobby</h2>
+      <p>
+        Raiden Shogun's favorite hobby is meditating in the Plane of Euthymia, a realm she created within her mind. In this sacred space, she contemplates her decisions and seeks deeper understanding of the nature of eternity and change.
+      </p>
+      <p>
+        When not meditating, the Raiden Shogun enjoys traditional Inazuman arts such as poetry and calligraphy. She appreciates the discipline required in these practices, viewing them as expressions of her philosophy. She also takes great pleasure in testing her combat skills against worthy opponents, constantly refining her already formidable abilities.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+  </footer>
+</body>
+</html>

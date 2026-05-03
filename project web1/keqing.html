@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keqing - Genshin Impact</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb
+    }
+
+    nav.top-nav {
+      background: #020617;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 2px solid #0ea5e9;
+    }
+
+    nav.top-nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #0ea5e9;
+      cursor: pointer;
+    }
+
+    nav.top-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav.top-nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    nav.top-nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all .3s
+    }
+
+    .back-btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px)
+    }
+
+    .character-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111827;
+      border-bottom: 1px solid rgba(14, 165, 233, 0.2);
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .character-nav a {
+      padding: 8px 16px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+    }
+
+    .character-nav a:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    .character-nav .character-name {
+      color: #0ea5e9;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      nav.top-nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav.top-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .character-nav {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+    }
+
+    header {
+      background: linear-gradient(135deg, #5b21b6, #a855f7);
+      padding: 40px 20px;
+      text-align: center
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px
+    }
+
+    .character-img {
+      max-width: 300px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(168, 85, 247, .3)
+    }
+
+    section {
+      background: #111827;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border-left: 4px solid #a855f7
+    }
+
+    section h2 {
+      color: #a855f7;
+      margin-bottom: 15px;
+      font-size: 1.8rem
+    }
+
+    .weapons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px
+    }
+
+    .weapon {
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid rgba(168, 85, 247, .3);
+      transition: all .3s
+    }
+
+    .weapon:hover {
+      border-color: #a855f7;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(168, 85, 247, .2)
+    }
+
+    .weapon h3 {
+      color: #a855f7;
+      margin-bottom: 8px
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: .9rem;
+      color: #94a3b8
+    }
+  </style>
+</head>
+
+<body>
+  <a href="genshhin.html" class="back-btn">← Back to Characters</a>
+  <header>
+    <h1>Keqing - The Lightning Yandere (joke)</h1>
+    <p>Electro Element | 5-Star DPS</p>
+  </header>
+  <div class="container">
+    <img src="keqing.png" alt="Keqing" class="character-img">
+    <section>
+      <h2>Story</h2>
+      <p>Keqing is a diligent Yuheng of the Liyue Qixing who values human initiative and progress. Her mastery over
+        Electro makes her a precise and quick fighter.</p>
+      <p>She prefers practical solutions and often acts to improve her community with decisive actions.</p>
+    </section>
+    <section>
+      <h2>Weapons</h2>
+      <p>Keqing's preferred weapons for combat:</p>
+      <div class="weapons-grid">
+        <div class="weapon">
+          <h3>Primordial Jade Cutter</h3>
+          <p>A sword that increases crit and provides HP scaling.</p>
+        </div>
+        <div class="weapon">
+          <h3>Skyward Blade</h3>
+          <p>A sword that increases crit rate and speed.</p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Favorite Hobby</h2>
+      <p>Keqing enjoys overseeing Liyue's development and ensuring systems work efficiently. She often takes a pragmatic
+        approach to governance.</p>
+    </section>
+  </div>
+  <footer>
+    <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+  </footer>
+</body>
+
+</html>

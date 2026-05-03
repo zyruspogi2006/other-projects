@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klee | Features</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #0f172a;
+        color: #e5e7eb;
+      }
+      .back-btn {
+        display: inline-block;
+        margin: 20px;
+        padding: 10px 20px;
+        background: #0ea5e9;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: all 0.3s;
+      }
+      .back-btn:hover {
+        background: #0284c7;
+        transform: translateY(-2px);
+      }
+      header {
+        background: linear-gradient(135deg, #7c2d12, #ea580c);
+        padding: 40px 20px;
+        text-align: center;
+      }
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+      nav#topNav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 16px;
+      }
+      nav#topNav a {
+        color: #fff7ed;
+        text-decoration: none;
+        padding: 8px 14px;
+        border-radius: 8px;
+        background: rgba(15, 23, 42, 0.35);
+      }
+      nav#topNav a:hover {
+        background: rgba(15, 23, 42, 0.55);
+      }
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      section {
+        background: #111827;
+        padding: 30px;
+        margin: 20px 0;
+        border-radius: 12px;
+        border-left: 4px solid #ea580c;
+      }
+      section h2 {
+        color: #ea580c;
+        margin-bottom: 15px;
+        font-size: 1.8rem;
+      }
+      .weapons-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+      }
+      .weapon {
+        background: #1f2937;
+        padding: 15px;
+        border-radius: 10px;
+        border: 2px solid rgba(234, 88, 12, 0.3);
+        transition: all 0.3s;
+      }
+      .weapon:hover {
+        border-color: #ea580c;
+        transform: translateY(-5px);
+        box-shadow: 0 8px 15px rgba(234, 88, 12, 0.2);
+      }
+      .weapon h3 {
+        color: #ea580c;
+        margin-bottom: 8px;
+      }
+      #hobbyText {
+        line-height: 1.6;
+      }
+      footer {
+        background: #020617;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        font-size: 0.9rem;
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#" class="back-btn" id="backLink">← Back</a>
+    <header>
+      <h1 id="charTitle"></h1>
+      <p id="charTagline"></p>
+      <nav id="topNav" aria-label="Primary"></nav>
+    </header>
+    <div class="container">
+      <section>
+        <h2 id="weaponsHeading"></h2>
+        <p id="weaponsIntro"></p>
+        <div class="weapons-grid" id="weaponsGrid"></div>
+      </section>
+      <section>
+        <h2 id="hobbyHeading"></h2>
+        <p id="hobbyText"></p>
+      </section>
+    </div>
+    <footer>
+      <p id="footerText"></p>
+    </footer>
+    <script src="js/features.js"></script>
+  </body>
+</html>

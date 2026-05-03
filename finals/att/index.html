@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klee | Home Portal</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #0f172a;
+        color: #e5e7eb;
+      }
+      .back-btn {
+        display: inline-block;
+        margin: 20px;
+        padding: 10px 20px;
+        background: #0ea5e9;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: all 0.3s;
+      }
+      .back-btn:hover {
+        background: #0284c7;
+        transform: translateY(-2px);
+      }
+      header {
+        background: linear-gradient(135deg, #7c2d12, #ea580c);
+        padding: 40px 20px;
+        text-align: center;
+      }
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+      nav#topNav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 16px;
+      }
+      nav#topNav a {
+        color: #fff7ed;
+        text-decoration: none;
+        padding: 8px 14px;
+        border-radius: 8px;
+        background: rgba(15, 23, 42, 0.35);
+      }
+      nav#topNav a:hover {
+        background: rgba(15, 23, 42, 0.55);
+      }
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      section.portal {
+        background: #111827;
+        padding: 30px;
+        margin: 20px 0;
+        border-radius: 12px;
+        border-left: 4px solid #ea580c;
+      }
+      section.portal h2 {
+        color: #ea580c;
+        margin-bottom: 15px;
+        font-size: 1.8rem;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+      }
+      .actions a {
+        display: inline-block;
+        padding: 12px 20px;
+        background: #ea580c;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: transform 0.2s;
+      }
+      .actions a:hover {
+        transform: translateY(-2px);
+        background: #c2410c;
+      }
+      footer {
+        background: #020617;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        font-size: 0.9rem;
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#" class="back-btn" id="backLink">← Back</a>
+    <header>
+      <h1 id="introHeading"></h1>
+      <nav id="topNav" aria-label="Primary"></nav>
+    </header>
+    <div class="container">
+      <section class="portal">
+        <h2>About this mini-site</h2>
+        <p id="introBody"></p>
+        <div class="actions">
+          <a id="linkHome" href="home.html">Story</a>
+          <a id="linkFeatures" href="features.html">Features</a>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <p id="footerText"></p>
+    </footer>
+    <script src="js/index.js"></script>
+  </body>
+</html>

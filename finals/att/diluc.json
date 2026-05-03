@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "mainTitle": "Diluc - The Dark knignt Hero",
+    "subTitle": "Pyro Element | 5-Star DPS"
+  },
+  "divClasses": [
+    "container",
+    "weapons-grid"
+  ],
+  "sections": [
+    {
+      "title": "Story",
+      "content": [
+        "As the owner of the Dawn Winery, known across Mondstadt as a stern and relentless protector of the city..."
+      ]
+    },
+    {
+      "title": "Weapons",
+      "content": [
+        "Diluc's preferred weapons for combat:",
+        "A greatsword that unleashes wind currents, perfect for Diluc's fiery attacks.",
+        "A legendary greatsword that increases attack power and damage bonus significantly.",
+        "A claymore that increases crit rate and rewards aggressive playstyles with higher damage."
+      ]
+    },
+    {
+      "title": "Favorite Hobby",
+      "content": [
+        "Diluc's favorite hobby is managing the Dawn Winery...",
+        "When not occupied with winery duties or his duties as the Darknight Hero..."
+      ]
+    }
+  ]
+}

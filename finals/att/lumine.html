@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumine - Genshin Impact</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .character-img {
+      max-width: 300px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3);
+    }
+
+    section {
+      background: #111827;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border-left: 4px solid #0ea5e9;
+    }
+
+    section h2 {
+      color: #0ea5e9;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    section p {
+      line-height: 1.8;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .weapons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .weapon {
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid rgba(14, 165, 233, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .weapon:hover {
+      border-color: #0ea5e9;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(14, 165, 233, 0.2);
+    }
+
+    .weapon h3 {
+      color: #0ea5e9;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .weapons-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="genshhin.html" class="back-btn">← Back to Characters</a>
+
+  <header>
+    <h1>Lumine - The Traveler</h1>
+    <p>Anemo Element | Main Character (Female)</p>
+  </header>
+
+  <div class="container">
+    <img src="lumine.png" alt="Lumine" class="character-img">
+
+    <section>
+      <h2>Story</h2>
+      <p>
+        Lumine is the female protagonist of Genshin Impact and one of two possible travelers. Like her counterpart Aether, she arrives in Teyvat searching for her lost sibling. Separated by unknown forces, Lumine embarks on an epic journey across the continent to reunite with what she lost.
+      </p>
+      <p>
+        Lumine's graceful combat style and determination have earned her respect from many regions. Despite her initial unfamiliarity with Teyvat, she quickly adapts and becomes an invaluable ally to those she meets. Her journey is marked by profound discoveries and meaningful connections that shape her destiny.
+      </p>
+    </section>
+
+    <section>
+      <h2>Weapons</h2>
+      <p>Lumine's preferred weapons for combat:</p>
+      <div class="weapons-grid">
+        <div class="weapon">
+          <h3>Skyward Blade</h3>
+          <p>A legendary sword with ethereal grace, delivering swift and powerful strikes.</p>
+        </div>
+        <div class="weapon">
+          <h3>Primordial Jade Cutter</h3>
+          <p>An elegant jade-forged blade that enhances both defensive and offensive capabilities.</p>
+        </div>
+        <div class="weapon">
+          <h3>Mistsplitter Reforged</h3>
+          <p>A sword infused with elemental energy, granting increased damage based on elemental affinities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Favorite Hobby</h2>
+      <p>
+        Lumine's favorite hobby is painting and capturing the beauty of Teyvat. She has a deep appreciation for art and finds inspiration in every landscape she encounters. From serene valleys to majestic mountains, she loves to immortalize these moments on canvas.
+      </p>
+      <p>
+        Beyond painting, Lumine enjoys spending quiet moments with her companions, sharing stories and dreams around a campfire. She values the meaningful conversations and bonds that develop through these intimate moments, finding that true wealth lies in friendship and shared experiences.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+  </footer>
+</body>
+</html>

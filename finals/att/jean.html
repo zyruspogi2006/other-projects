@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jean - Genshin Impact</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #0f172a;
+        color: #e5e7eb;
+      }
+
+      .back-btn {
+        display: inline-block;
+        margin: 20px;
+        padding: 10px 20px;
+        background: #0ea5e9;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 8px;
+        transition: all 0.3s;
+      }
+
+      .back-btn:hover {
+        background: #0284c7;
+        transform: translateY(-2px);
+      }
+
+      header {
+        background: linear-gradient(135deg, #065f46, #10b981);
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .character-img {
+        max-width: 300px;
+        margin: 20px auto;
+        display: block;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+      }
+
+      section {
+        background: #111827;
+        padding: 30px;
+        margin: 20px 0;
+        border-radius: 12px;
+        border-left: 4px solid #10b981;
+      }
+
+      section h2 {
+        color: #10b981;
+        margin-bottom: 15px;
+        font-size: 1.8rem;
+      }
+
+      .weapons-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+      }
+
+      .weapon {
+        background: #1f2937;
+        padding: 15px;
+        border-radius: 10px;
+        border: 2px solid rgba(16, 185, 129, 0.3);
+        transition: all 0.3s;
+      }
+
+      .weapon:hover {
+        border-color: #10b981;
+        transform: translateY(-5px);
+        box-shadow: 0 8px 15px rgba(16, 185, 129, 0.2);
+      }
+
+      .weapon h3 {
+        color: #10b981;
+        margin-bottom: 8px;
+      }
+
+      footer {
+        background: #020617;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        font-size: 0.9rem;
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a href="genshhin.html" class="back-btn">← Back to Characters</a>
+    <header>
+      <h1>Jean - The Acting Grand Master</h1>
+      <p>Anemo Element | 5-Star Healer</p>
+    </header>
+    <div class="container">
+      <img src="jean.png" alt="Jean" class="character-img" />
+      <section>
+        <h2>Story</h2>
+        <p>
+          serves as the Acting Grand Master of the Knights of Favonius, known
+          for her strong sense of duty and quiet leadership. Calm, disciplined,
+          and endlessly hardworking, she often puts the needs of Mondstadt above
+          her own well-being, earning deep respect from both citizens and fellow
+          knights. In combat, Jean excels as a versatile support and healer,
+          using her Anemo abilities to control crowds, cleanse debuffs, and
+          restore her team's HP while still dealing respectable damage. Despite
+          her composed exterior, she struggles with overwork and self-pressure,
+          which makes her feel very human and relatable, and adds emotional
+          depth to her role as Mondstadt's steadfast protector.
+        </p>
+      </section>
+      <section>
+        <h2>Weapons</h2>
+        <p>Jean's preferred weapons for combat:</p>
+        <div class="weapons-grid">
+          <div class="weapon">
+            <h3>Aquila Favonia</h3>
+            <p>A sword that boosts physical damage and healing utility.</p>
+          </div>
+          <div class="weapon">
+            <h3>Skyward Blade</h3>
+            <p>A balanced sword for varied builds.</p>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Favorite Hobby</h2>
+        <p>
+          Jean enjoys training and aiding those in need. Her leadership and work
+          ethic are exemplary.
+        </p>
+      </section>
+    </div>
+    <footer>
+      <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+    </footer>
+  </body>
+</html>

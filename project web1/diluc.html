@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diluc - Genshin Impact</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    nav.top-nav {
+      background: #020617;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 2px solid #0ea5e9;
+    }
+
+    nav.top-nav .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #0ea5e9;
+      cursor: pointer;
+    }
+
+    nav.top-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav.top-nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    nav.top-nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    .character-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111827;
+      border-bottom: 1px solid rgba(14, 165, 233, 0.2);
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .character-nav a {
+      padding: 8px 16px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-size: 0.9rem;
+    }
+
+    .character-nav a:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    .character-nav .character-name {
+      color: #0ea5e9;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      nav.top-nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav.top-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .character-nav {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+    }
+
+    header {
+      background: linear-gradient(135deg, #7c2d12, #ea580c);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .character-img {
+      max-width: 300px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(234, 88, 12, 0.3);
+    }
+
+    section {
+      background: #111827;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border-left: 4px solid #ea580c;
+    }
+
+    section h2 {
+      color: #ea580c;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    section p {
+      line-height: 1.8;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .weapons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .weapon {
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid rgba(234, 88, 12, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .weapon:hover {
+      border-color: #ea580c;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(234, 88, 12, 0.2);
+    }
+
+    .weapon h3 {
+      color: #ea580c;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .weapons-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="logo" onclick="window.location='index.htm'">⚔️ Genshin Impact</div>
+    <ul>
+      <li><a href="index.htm">Home</a></li>
+      <li><a href="genshhin.html">Characters</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <div class="character-nav">
+    <span class="character-name">🔥 Diluc - The Dark Knight Hero</span>
+    <div>
+      <a href="lumine.html">← Previous</a>
+      <a href="genshhin.html">All Characters</a>
+      <a href="raiden.html">Next →</a>
+    </div>
+  </div>
+
+  <a href="genshhin.html" class="back-btn">← Back to Characters</a>
+
+  <header>
+    <h1>Diluc - The Dark Knight Hero</h1>
+    <p>Pyro Element | 5-Star DPS</p>
+  </header>
+
+  <div class="container">
+    <img src="diluc.png" alt="Diluc" class="character-img">
+
+    <section>
+      <h2>Story</h2>
+      <p>
+        Diluc is the wealthy and powerful owner of the Dawn Winery in Mondstadt. Once a knight of Favonius, he left the order due to his father's mysterious death and lack of justice. Now, Diluc fights in the shadows as the "Darknight Hero," protecting Mondstadt from evil.
+      </p>
+      <p>
+        Despite his cold and reserved demeanor, Diluc deeply cares about his homeland and its people. His fiery red hair and fierce determination make him one of Teyvat's most formidable warriors. Behind his serious exterior lies a man burdened by loss but driven by a desire to protect what matters most.
+      </p>
+    </section>
+
+    <section>
+      <h2>Weapons</h2>
+      <p>Diluc's preferred weapons for combat:</p>
+      <div class="weapons-grid">
+        <div class="weapon">
+          <h3>Skyward Pride</h3>
+          <p>A greatsword that unleashes wind currents, perfect for Diluc's fiery attacks.</p>
+        </div>
+        <div class="weapon">
+          <h3>Wolf's Gravestone</h3>
+          <p>A legendary greatsword that increases attack power and damage bonus significantly.</p>
+        </div>
+        <div class="weapon">
+          <h3>Serpent Spine</h3>
+          <p>A claymore that increases crit rate and rewards aggressive playstyles with higher damage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Favorite Hobby</h2>
+      <p>
+        Diluc's favorite hobby is managing the Dawn Winery. Despite his role as a vigilante, he takes great pride in running the winery and producing fine wines. The work helps him unwind from his nightly activities and provides him with a sense of normalcy.
+      </p>
+      <p>
+        When not occupied with winery duties or his duties as the Darknight Hero, Diluc enjoys training and perfecting his combat techniques. He is a perfectionist who constantly seeks to improve his skills to better protect Mondstadt. He also has a subtle soft side and occasionally enjoys peaceful moments watching sunsets over his vineyard.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+  </footer>
+</body>
+</html>

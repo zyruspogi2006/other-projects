@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "siteTitle": "Klee - Genshin Impact",
+    "pageTitles": {
+      "index": "Klee | Home Portal",
+      "home": "Klee | Story",
+      "features": "Klee | Features"
+    }
+  },
+  "nav": [
+    { "label": "Portal", "href": "index.html" },
+    { "label": "Story", "href": "home.html" },
+    { "label": "Features", "href": "features.html" }
+  ],
+  "backLink": {
+    "href": "genshhin.html",
+    "label": "← Back to Characters"
+  },
+  "character": {
+    "title": "Klee - The Spark Knight",
+    "tagline": "Pyro Element | 5-Star DPS",
+    "imageSrc": "klee.png",
+    "imageAlt": "Klee"
+  },
+  "story": {
+    "heading": "Story",
+    "paragraphs": [
+      "Klee is a cheerful, mischievous child from Mondstadt who serves as the “Spark Knight” of the Knights of Favonius and is famous for her love of explosives and playful curiosity. Her story highlights a bright, adventurous personality that often gets her into trouble but endears her to friends and guardians.",
+      "Her energetic nature brings joy to those around her, but her antics sometimes get her in trouble. Loyal and innocent, Klee's pyrotechnics are as effective as they are adorable."
+    ]
+  },
+  "weaponsSection": {
+    "heading": "Weapons",
+    "intro": "Klee's preferred weapons for combat:",
+    "items": [
+      {
+        "name": "Lost Prayer to the Sacred Winds",
+        "description": "A catalyst that increases movement and damage over time."
+      },
+      {
+        "name": "Skyward Atlas",
+        "description": "A catalyst that increases elemental damage and provides strong buffs."
+      }
+    ]
+  },
+  "hobby": {
+    "heading": "Favorite Hobby",
+    "text": "Her favorite hobbies are inventing and testing whimsical “explosive toys,” exploring the countryside with childlike wonder, and spending time adventuring and playing with the people she cares about."
+  },
+  "indexIntro": {
+    "heading": "Spark Knight Archive",
+    "description": "Separation of concerns: data lives in content.json, structure in HTML, and logic in the js folder. Pick a page below—scripts load JSON and update the DOM by element ID without a full refresh.",
+    "linkHomeLabel": "Story & portrait",
+    "linkFeaturesLabel": "Weapons & hobby"
+  },
+  "footer": "Fan-made website. Genshin Impact © HoYoverse."
+}

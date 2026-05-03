@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raiden Shogun - Genshin Impact</title>
+  <link rel="stylesheet" href="raiden.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 10px 20px;
+      background: #0ea5e9;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #0284c7;
+      transform: translateY(-2px);
+    }
+
+    header {
+      background: linear-gradient(135deg, #5b21b6, #a855f7);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .character-img {
+      max-width: 300px;
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(168, 85, 247, 0.3);
+    }
+
+    section {
+      background: #111827;
+      padding: 30px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border-left: 4px solid #a855f7;
+    }
+
+    section h2 {
+      color: #a855f7;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    section p {
+      line-height: 1.8;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .weapons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .weapon {
+      background: #1f2937;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid rgba(168, 85, 247, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .weapon:hover {
+      border-color: #a855f7;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(168, 85, 247, 0.2);
+    }
+
+    .weapon h3 {
+      color: #a855f7;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .weapons-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Back Button: href and label injected by JS -->
+  <a id="backBtn" class="back-btn" href="#"></a>
+
+  <!-- Header: title, subtitle, and gradient injected by JS -->
+  <header id="mainHeader"></header>
+
+  <div class="container">
+
+    <!-- Character Image: src and alt injected by JS -->
+    <img id="characterImg" class="character-img" src="" alt="">
+
+    <!-- Sections container: all <section> elements built by JS -->
+    <div id="sectionsContainer"></div>
+
+  </div>
+
+  <!-- Footer: text injected by JS -->
+  <footer id="mainFooter"></footer>
+
+  <!-- DOM Manipulation Script -->
+  <script src="raiden.js"></script>
+
+</body>
+</html>
+

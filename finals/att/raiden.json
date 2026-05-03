@@ -1,0 +1,56 @@
+{
+  "header": {
+    "title": "Raiden Shogun - The Electro Archon",
+    "subtitle": "Electro Element | 5-Star Archon",
+    "gradientFrom": "#5b21b6",
+    "gradientTo": "#a855f7"
+  },
+  "character": {
+    "imgSrc": "raiden.png",
+    "imgAlt": "Raiden Shogun"
+  },
+  "backBtn": {
+    "href": "genshhin.html",
+    "label": "← Back to Characters"
+  },
+  "sections": [
+    {
+      "id": "story",
+      "heading": "Story",
+      "paragraphs": [
+        "The Raiden Shogun is the electro Archon and the supreme ruler of Inazuma. Known as \"Raiden Ei,\" she has ruled the Inazuma Shogunate for thousands of years with unwavering resolve. Her dream of \"Eternity\" drives all her actions, though the pursuit of this ideal has created conflict across her domain.",
+        "Despite her stoic and formal demeanor, the Raiden Shogun possesses great strength and wisdom accumulated over millennia. She is a master of the blade and commands electro powers with devastating precision. Her journey involves balancing her vision of eternity with the changing desires of her people and allies."
+      ]
+    },
+    {
+      "id": "weapons",
+      "heading": "Weapons",
+      "intro": "Raiden Shogun's preferred weapons for combat:",
+      "weapons": [
+        {
+          "name": "Engulfing Lightning",
+          "description": "The signature weapon of Raiden Shogun, greatly increasing her energy recharge and burst damage."
+        },
+        {
+          "name": "The Catch",
+          "description": "A polearm that increases burst damage and energy recovery, perfect for elemental burst builds."
+        },
+        {
+          "name": "Lithic Spear",
+          "description": "A polearm that grows stronger the more Liyue characters are in the party, offering increased ATK."
+        }
+      ]
+    },
+    {
+      "id": "hobby",
+      "heading": "Favorite Hobby",
+      "paragraphs": [
+        "Raiden Shogun's favorite hobby is meditating in the Plane of Euthymia, a realm she created within her mind. In this sacred space, she contemplates her decisions and seeks deeper understanding of the nature of eternity and change.",
+        "When not meditating, the Raiden Shogun enjoys traditional Inazuman arts such as poetry and calligraphy. She appreciates the discipline required in these practices, viewing them as expressions of her philosophy. She also takes great pleasure in testing her combat skills against worthy opponents, constantly refining her already formidable abilities."
+      ]
+    }
+  ],
+  "footer": {
+    "text": "Fan-made website. Genshin Impact © HoYoverse."
+  }
+}

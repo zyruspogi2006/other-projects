@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Genshin Impact Fan Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #020617;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px;
+        }
+
+        nav a {
+            color: #93c5fd;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0ea5e9;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #1a1f3a, #0f172a);
+            padding: 16px;
+            border-radius: 12px;
+            transition: 0.3s ease;
+            text-align: center;
+            border: 1px solid rgba(14, 165, 233, .2);
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        a.card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin-top: 10px;
+            color: #fff;
+        }
+
+        .card p {
+            color: #93c5fd;
+            font-size: 0.85rem;
+        }
+
+        /* Element glows */
+        .pyro {
+            box-shadow: 0 0 15px rgba(255, 0, 0, .3);
+        }
+
+        .electro {
+            box-shadow: 0 0 15px rgba(139, 0, 255, .3);
+        }
+
+        .hydro {
+            box-shadow: 0 0 15px rgba(14, 165, 233, .3);
+        }
+
+        .cryo {
+            box-shadow: 0 0 15px rgba(96, 165, 250, .3);
+        }
+
+        .anemo {
+            box-shadow: 0 0 15px rgba(34, 197, 94, .3);
+        }
+
+        .geo {
+            box-shadow: 0 0 15px rgba(245, 158, 11, .3);
+        }
+
+        .dendro {
+            box-shadow: 0 0 15px rgba(74, 222, 128, .3);
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+        nav.top-nav {
+            background: #020617;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            border-bottom: 2px solid #0ea5e9;
+        }
+
+        nav.top-nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0ea5e9;
+        }
+
+        nav.top-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav.top-nav a {
+            color: #93c5fd;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        nav.top-nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 10px rgba(14, 165, 233, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            nav.top-nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav.top-nav ul {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="top-nav">
+        <div class="logo">Genshin Impact</div>
+        <ul>
+            <li><a href="index.htm">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#characters">Characters</a></li>
+            <li><a href="#elements">Elements</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Genshin Impact</h1>
+        <p>Explore Teyvat • Meet Characters • Discover Elements</p>
+    </header>
+
+    <nav>
+        <a href="#about">Jump to Section:</a>
+        <a href="#about">About</a>
+        <a href="#characters">Characters</a>
+        <a href="#elements">Elements</a>
+        <a href="#items">Items</a>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About</h2>
+        <p>
+            Genshin Impact is an open-world action RPG developed by HoYoverse.
+            Players explore Teyvat, master elemental powers, and uncover the truth behind the gods and the Abyss.
+        </p>
+    </section>
+
+    <!-- CHARACTERS -->
+    <section id="characters">
+        <h2>Popular Characters</h2>
+
+        <div class="cards">
+            <a href="aether.html" class="card-link">
+                <div class="card">
+                    <img src="aether.png">
+                    <h3>Aether</h3>
+                    <p>Main Traveler</p>
+                </div>
+            </a>
+
+            <a href="lumine.html" class="card-link">
+                <div class="card">
+                    <img src="lumine.png">
+                    <h3>Lumine</h3>
+                    <p>Main Traveler</p>
+                </div>
+            </a>
+
+            <a href="diluc.html" class="card-link">
+                <div class="card pyro">
+                    <img src="diluc.png">
+                    <h3>Diluc</h3>
+                    <p>Pyro DPS</p>
+                </div>
+            </a>
+
+            <a href="raiden.html" class="card-link">
+                <div class="card electro">
+                    <img src="raiden.png">
+                    <h3>Raiden Shogun</h3>
+                    <p>Electro Archon</p>
+                </div>
+            </a>
+
+            <a href="venti.html" class="card-link">
+                <div class="card anemo">
+                    <img src="venti.png">
+                    <h3>Venti</h3>
+                    <p>Anemo Bard</p>
+                </div>
+            </a>
+
+            <a href="klee.html" class="card-link">
+                <div class="card pyro">
+                    <img src="klee.png">
+                    <h3>Klee</h3>
+                    <p>Pyro DPS</p>
+                </div>
+            </a>
+
+            <a href="zhongli.html" class="card-link">
+                <div class="card geo">
+                    <img src="zhongli.png">
+                    <h3>Zhongli</h3>
+                    <p>Geo Support</p>
+                </div>
+            </a>
+
+            <a href="ganyu.html" class="card-link">
+                <div class="card cryo">
+                    <img src="ganyu.png">
+                    <h3>Ganyu</h3>
+                    <p>Cryo DPS</p>
+                </div>
+            </a>
+
+            <a href="hutao.html" class="card-link">
+                <div class="card pyro">
+                    <img src="hutao.png">
+                    <h3>Hu Tao</h3>
+                    <p>Pyro DPS</p>
+                </div>
+            </a>
+
+            <a href="tartaglia.html" class="card-link">
+                <div class="card hydro">
+                    <img src="tartaglia.png">
+                    <h3>Tartaglia (Childe)</h3>
+                    <p>Hydro DPS</p>
+                </div>
+            </a>
+
+            <a href="fischl.html" class="card-link">
+                <div class="card electro">
+                    <img src="fischl.png">
+                    <h3>Fischl</h3>
+                    <p>Electro Support</p>
+                </div>
+            </a>
+
+            <a href="keqing.html" class="card-link">
+                <div class="card electro">
+                    <img src="keqing.png">
+                    <h3>Keqing</h3>
+                    <p>Electro DPS</p>
+                </div>
+            </a>
+
+            <a href="mona.html" class="card-link">
+                <div class="card hydro">
+                    <img src="mona.png">
+                    <h3>Mona</h3>
+                    <p>Hydro Support</p>
+                </div>
+            </a>
+
+            <a href="xiao.html" class="card-link">
+                <div class="card anemo">
+                    <img src="xiao.png">
+                    <h3>Xiao</h3>
+                    <p>Anemo DPS</p>
+                </div>
+            </a>
+
+            <a href="albedo.html" class="card-link">
+                <div class="card geo">
+                    <img src="albedo.png">
+                    <h3>Albedo</h3>
+                    <p>Geo Support</p>
+                </div>
+            </a>
+
+            <a href="bennett.html" class="card-link">
+                <div class="card pyro">
+                    <img src="bennett.png">
+                    <h3>Bennett</h3>
+                    <p>Pyro Support</p>
+                </div>
+            </a>
+
+            <a href="sucrose.html" class="card-link">
+                <div class="card anemo">
+                    <img src="sucrose.png">
+                    <h3>Sucrose</h3>
+                    <p>Anemo Support</p>
+                </div>
+            </a>
+
+            <a href="noelle.html" class="card-link">
+                <div class="card geo">
+                    <img src="noelle.png">
+                    <h3>Noelle</h3>
+                    <p>Geo Tank</p>
+                </div>
+            </a>
+
+            <a href="barbara.html" class="card-link">
+                <div class="card hydro">
+                    <img src="barbara.png">
+                    <h3>Barbara</h3>
+                    <p>Hydro Healer</p>
+                </div>
+            </a>
+
+            <a href="jean.html" class="card-link">
+                <div class="card anemo">
+                    <img src="jean.png">
+                    <h3>Jean</h3>
+                    <p>Anemo Healer</p>
+                </div>
+            </a>
+
+            <a href="qiqi.html" class="card-link">
+                <div class="card cryo">
+                    <img src="qiqi.png">
+                    <h3>Qiqi</h3>
+                    <p>Cryo Healer</p>
+                </div>
+            </a>
+
+            <a href="eula.html" class="card-link">
+                <div class="card cryo">
+                    <img src="eula.png">
+                    <h3>Eula</h3>
+                    <p>Cryo DPS</p>
+                </div>
+            </a>
+
+            <a href="razor.html" class="card-link">
+                <div class="card electro">
+                    <img src="razor.png">
+                    <h3>Razor</h3>
+                    <p>Electro DPS</p>
+                </div>
+            </a>
+
+            <a href="sayu.html" class="card-link">
+                <div class="card anemo">
+                    <img src="sayu.png">
+                    <h3>Sayu</h3>
+                    <p>Anemo Healer</p>
+                </div>
+            </a>
+
+            <a href="chongyun.html" class="card-link">
+                <div class="card cryo">
+                    <img src="chongyun.png">
+                    <h3>Chongyun</h3>
+                    <p>Cryo DPS</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ELEMENTS -->
+    <section id="elements">
+        <h2>Elements of Teyvat</h2>
+
+        <div class="cards">
+            <div class="card pyro">Pyro</div>
+            <div class="card hydro">Hydro</div>
+            <div class="card electro">Electro</div>
+            <div class="card cryo">Cryo</div>
+            <div class="card anemo">Anemo</div>
+            <div class="card geo">Geo</div>
+            <div class="card dendro">Dendro</div>
+        </div>
+    </section>
+
+    <!-- ITEMS -->
+    <section id="items">
+        <h2>Items & Equipment</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Weapons</h3>
+                <ul style="margin-top:10px; text-align: left;">
+                    <li>Wolf's Gravestone</li>
+                    <li>Skyward Blade</li>
+                    <li>Primordial Jade Cutter</li>
+                    <li>Lost Prayer to the Sacred Winds</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Artifacts</h3>
+                <ul style="margin-top:10px; text-align: left;">
+                    <li>Noblesse Oblige</li>
+                    <li>Gladiator's Finale</li>
+                    <li>Wanderer's Troupe</li>
+                    <li>Viridescent Venerer</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Ascension Materials</h3>
+                <ul style="margin-top:10px; text-align: left;">
+                    <li>Pyro/Hydro/Electro Gems</li>
+                    <li>Common & Boss Materials</li>
+                    <li>Talent Books</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Fan-made website. Genshin Impact © HoYoverse.</p>
+    </footer>
+
+</body>
+
+</html>
