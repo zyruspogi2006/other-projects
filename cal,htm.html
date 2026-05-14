@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Grade Calculator</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+    input { width: 60px; }
+    #result { font-weight: bold; font-size: 1.2em; color: #007bff; }
+  </style>
+</head>
+<body>
+  <h1>📘😊 Simple Grade Calculator</h1>
+  <table id="gradeTable">
+    <tr>
+      <th>Component</th>
+      <th>Score (%)</th>
+    </tr>
+    <tr>
+      <td>Class standing</td>
+      <td><input type="number" id="score0" value="" /></td>
+    <tr>
+      <td>Prelims</td>
+      <td><input type="number" id="score3" value="" /></td>
+    <tr>
+      <td>Midterm</td>
+      <td><input type="number" id="score4" value="" /></td>
+    </tr>
+    <tr>
+      <td>Finals</td>
+      <td><input type="number" id="score5" value="" /></td>
+    </tr>
+  </table>
+  <button onclick="calculateAverage()">Calculate Grade</button>
+  <p id="result">Your final grade is: </p>
+
+  <script>
+    function calculateAverage() {
+      const classStanding = Number(document.getElementById('score0').value);
+      const prelim = Number(document.getElementById('score3').value);
+      const midterm = Number(document.getElementById('score4').value);
+      const finals = Number(document.getElementById('score5').value);
+
+      // Example: 40/60 = 0.6 * 36 = 24, 24 + 63 = 87
+      const totalPossible = 40;
+      function getWeight(index) {
+        if (index === 0) return 36; // Class standing weight
+        if (index === 3) return 20; // Prelims weight
+        if (index === 4) return 20; // Midterm weight
+        if (index === 5) return 24; // Finals weight
+        return 0; // Default case
+      }
+      const classStandingPart = (classStanding / totalPossible) * getWeight(0);
+      const prelimPart = prelim;
+      const midtermPart = midterm;
+      const finalsPart = finals;
+      const otherScores = prelimPart + midtermPart + finalsPart;
+      const finalGrade = classStandingPart + otherScores;
+
+      const weight = getWeight(0);
+      const classStandingText = `(${classStanding} / ${totalPossible})  ${weight     } = ${classStandingPart.toFixed(2)}`;
+      const prelimText = `(${prelim} / ${totalPossible}) ${getWeight(3)} = ${prelimPart.toFixed(2)}`;
+      const midtermText = `(${midterm} / ${totalPossible})  ${getWeight(4)} = ${midtermPart.toFixed(2)}`;
+      const finalsText = `(${finals} / ${totalPossible})  ${getWeight(5)} = ${finalsPart.toFixed(2)}`;
+      const otherScoresText = `${prelimPart.toFixed(2)} + ${midtermPart.toFixed(2)} + ${finalsPart.toFixed(2)}`;     
+      let resultText = `Your final grade is: ${finalGrade.toFixed(2)}%<br>`;
+      resultText += `<small>Example: (${classStanding} / ${totalPossible}) ${weight} = ${classStandingPart.toFixed(2)}<br>`;
+      resultText += `${classStandingPart.toFixed(2)} + ${otherScores} = ${finalGrade.toFixed(2)}</small><br>`;
+
+      if (finalGrade < 73) {
+        resultText += "<br>Failed";
+      } else {
+        resultText += "<br>Passed";
+      }
+      document.getElementById('result').innerHTML = resultText;
+    }
+  </script>
+</body>
+</html>
